@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Desenvolvedor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"> MeuPortfólio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#about">Sobre</a></li>
+            <li><a href="#projects">Projetos</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Olá, eu sou <span class="highlight">Desenvolvedor</span></h1>
+            <p>Criando soluções digitais inovadoras</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">Ver Projetos</a>
+                <a href="#contact" class="btn secondary">Contato</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Sobre Mim</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Desenvolvedor full-stack com experiência em JavaScript, React, Node.js e mais.</p>
+                <div class="skills">
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">SQL</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Projetos</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>E-commerce API</h3>
+                <p>API RESTful para loja virtual</p>
+                <div class="tags"><span>Node.js</span><span>Express</span></div>
+            </div>
+            <div class="project-card">
+                <h3>Task Manager</h3>
+                <p>Gerenciador de tarefas</p>
+                <div class="tags"><span>React</span><span>Firebase</span></div>
+            </div>
+            <div class="project-card">
+                <h3>Chat App</h3>
+                <p>Aplicativo de mensagens</p>
+                <div class="tags"><span>Socket.io</span><span>React</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contato</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Nome" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Mensagem" rows="5" required></textarea>
+            <button type="submit" class="btn primary">Enviar</button>
+        </form>
+        <div class="social-links">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Twitter</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 MeuPortfólio. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
